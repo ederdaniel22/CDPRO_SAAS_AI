@@ -1,0 +1,3 @@
+[submodule "SaaS-Starter"]
+	path = SaaS-Starter
+	url = https://github.com/cienciadosdados/SaaS-Starter.git

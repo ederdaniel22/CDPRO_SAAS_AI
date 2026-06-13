@@ -1,0 +1,1 @@
+The Podcast SaaS architecture utilizes a Next.js frontend, Convex backend, and Inngest for background AI audio processing, all managed through a structured multi-agent delegation protocol.

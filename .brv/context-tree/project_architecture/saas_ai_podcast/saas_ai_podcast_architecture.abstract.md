@@ -1,0 +1,1 @@
+The SaaS AI podcast project utilizes a modern technology stack comprising Next.js 16 for the application framework, Convex for database management, Inngest for background job processing, and Clerk for authentication.

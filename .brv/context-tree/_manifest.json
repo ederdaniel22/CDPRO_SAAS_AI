@@ -1,0 +1,47 @@
+{
+  "active_context": [
+    {
+      "order": 3,
+      "path": "_index.md",
+      "tokens": 439,
+      "type": "summary"
+    },
+    {
+      "order": 2,
+      "path": "project_architecture/_index.md",
+      "tokens": 485,
+      "type": "summary"
+    },
+    {
+      "order": 1,
+      "path": "project_architecture/saas_ai_podcast/_index.md",
+      "tokens": 532,
+      "type": "summary"
+    },
+    {
+      "abstractPath": "project_architecture/saas_ai_podcast/podcast_saas_architecture.abstract.md",
+      "abstractTokens": 47,
+      "importance": 50,
+      "path": "project_architecture/saas_ai_podcast/podcast_saas_architecture.md",
+      "tokens": 47,
+      "type": "context"
+    },
+    {
+      "abstractPath": "project_architecture/saas_ai_podcast/saas_ai_podcast_architecture.abstract.md",
+      "abstractTokens": 54,
+      "importance": 50,
+      "path": "project_architecture/saas_ai_podcast/saas_ai_podcast_architecture.md",
+      "tokens": 54,
+      "type": "context"
+    }
+  ],
+  "generated_at": "2026-06-13T00:19:08.720Z",
+  "lane_tokens": {
+    "contexts": 101,
+    "stubs": 0,
+    "summaries": 1456
+  },
+  "source_fingerprint": "a4f5ed95b1ba2cc6a3781b34d6ed6fb3bb5f427980156090511c57d885931c02",
+  "total_tokens": 1557,
+  "version": 1
+}

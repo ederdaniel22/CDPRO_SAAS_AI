@@ -1,9 +1,22 @@
 {
-  "curationsSinceDream": 0,
+  "curationsSinceDream": 2,
   "lastDreamAt": "2026-06-13T00:19:08.721Z",
   "lastDreamLogId": "drm-1781309934803",
   "pendingMerges": [],
-  "staleSummaryPaths": [],
+  "staleSummaryPaths": [
+    {
+      "enqueuedAt": 1781381186813,
+      "path": "project_architecture/saas_ai_podcast/architecture_overview.md"
+    },
+    {
+      "enqueuedAt": 1781381233026,
+      "path": "project_architecture/saas_ai_podcast/strategic_ideation_summary.md"
+    },
+    {
+      "enqueuedAt": 1781381233026,
+      "path": "project_architecture/saas_ai_podcast/technology_stack_overview.md"
+    }
+  ],
   "totalDreams": 1,
   "version": 1
 }
